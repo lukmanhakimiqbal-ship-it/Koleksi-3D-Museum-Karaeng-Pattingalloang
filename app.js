@@ -1,6 +1,7 @@
 const $ = (s) => document.querySelector(s);
 const FIELDS = [["kategori","f-kategori"],["bahan","f-bahan"],["periode","f-periode"]];
 let koleksi = [];
+let current = [];
 
 fetch("data/koleksi.json")
   .then((r) => r.json())
@@ -27,6 +28,7 @@ function render() {
   const list = koleksi.filter((k) =>
     FIELDS.every(([key, id]) => !$("#" + id).value || k[key] === $("#" + id).value) &&
     (!q || [k.nama, k.kode, k.situs, k.deskripsi].join(" ").toLowerCase().includes(q)));
+  current = list;
   $("#count").textContent = `${list.length} dari ${koleksi.length} objek`;
   $("#grid").innerHTML = list.length ? list.map((k) => `
     <button class="card" data-id="${esc(k.kode)}">
@@ -42,12 +44,19 @@ function render() {
 
 function openDetail(kode) {
   const k = koleksi.find((x) => x.kode === kode); if (!k) return;
+  const list = current.some((x) => x.kode === kode) ? current : koleksi;
+  const idx = list.findIndex((x) => x.kode === kode);
+  $("#prev").onclick = () => openDetail(list[(idx - 1 + list.length) % list.length].kode);
+  $("#next").onclick = () => openDetail(list[(idx + 1) % list.length].kode);
+  $("#prev").hidden = $("#next").hidden = list.length < 2;
+  $("#pos").textContent = `${idx + 1} / ${list.length}`;
+
   const mv = $("#mv"), err = $("#mv-error");
   err.hidden = true;
-  mv.onerror = () => (err.hidden = false);
   mv.addEventListener("error", () => (err.hidden = false), { once: true });
   mv.setAttribute("alt", "Model 3D " + k.nama);
   mv.setAttribute("src", k.model);
+  mv.setAttribute("orientation", k.orientasi || "0deg 0deg 0deg");
   if (k.poster) mv.setAttribute("poster", k.poster); else mv.removeAttribute("poster");
   const rows = [["Kode", k.kode], ["Kategori", k.kategori], ["Bahan", k.bahan], ["Periode", k.periode],
     ["Situs", k.situs], ["Dimensi", k.dimensi], ["Kondisi", k.kondisi], ["Tahun akuisisi", k.tahun]]
@@ -55,13 +64,19 @@ function openDetail(kode) {
   $("#info").innerHTML = `<h2>${esc(k.nama)}</h2>
     <dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
     ${k.deskripsi ? `<p>${esc(k.deskripsi)}</p>` : ""}`;
-  $("#detail").showModal();
+  if (!$("#detail").open) $("#detail").showModal();
+  $("#detail").scrollTop = 0;
   history.replaceState(null, "", "#" + encodeURIComponent(kode));
 }
 
 $("#close").addEventListener("click", () => $("#detail").close());
 $("#detail").addEventListener("close", () => history.replaceState(null, "", location.pathname));
 $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.target.close(); });
+document.addEventListener("keydown", (e) => {
+  if (!$("#detail").open || e.target.id === "mv") return;
+  if (e.key === "ArrowLeft") $("#prev").click();
+  if (e.key === "ArrowRight") $("#next").click();
+});
 window.addEventListener("load", () => {
   const h = decodeURIComponent(location.hash.slice(1));
   if (h) setTimeout(() => openDetail(h), 500);

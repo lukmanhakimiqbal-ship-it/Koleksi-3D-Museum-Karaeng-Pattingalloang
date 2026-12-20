@@ -51,3 +51,9 @@ model-viewer{width:100%;height:100%;min-height:22rem;--poster-color:transparent}
   .filters{position:static}
   dialog[open]{grid-template-columns:1fr}
 }
+.nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:1.6rem;line-height:1;padding:0}
+.nav:hover{border-color:var(--teal);color:var(--teal)}
+.nav.prev{left:.75rem}
+.nav.next{right:.75rem}
+.pos{position:absolute;left:50%;bottom:.75rem;transform:translateX(-50%);z-index:2;font-size:.85rem;color:var(--muted);background:var(--paper);padding:.15rem .7rem;border-radius:99px;border:1px solid var(--line)}
+.info h2{padding-right:5rem}
