@@ -9,7 +9,7 @@
     "deskripsi": "Terbuat dari bahan tanah liat yang dibakar, berbentuk persegi panjang, berwarna merah bata dan memiliki ragam hias menyerupai perahu (lepa-lepa). Berfungsi sebagai batu penyusun dinding Benteng Somba Opu. Keadaan benda tidak utuh.",
     "dimensi": "Pj 21,5 cm\r\nLbr 14 cm\r\nTbl 4 cm",
     "model": "models/BB2Kapal.glb",
-    "poster": "",
+    "poster": "posters/BB2Kapal.jpg",
     "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
@@ -24,7 +24,7 @@
     "deskripsi": "Terbuat dari bahan tanah liat yang dibakar, berbentuk persegi panjang, dan berwarna merah bata. Berfungsi sebagai batu penyusun dinding Benteng Somba Opu. Keadaan benda tidak utuh.",
     "dimensi": "Pj 29,5 cm\r\nLbr 16 cm\r\nTbl 4,5 cm",
     "model": "models/BB3Geometris.glb",
-    "poster": "",
+    "poster": "posters/BB3Geometris.jpg",
     "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
@@ -39,7 +39,7 @@
     "deskripsi": "Terbuat dari tanah liat yang dibakar, berbentuk persegi panjang, dan berwarna merah bata. Memiliki ragam hias suluran daun pakis dengan teknik gores (terra). Berfungsi sebagai batu penyusun dinding Benteng Somba Opu. Keadaan benda tidak utuh.",
     "dimensi": "Pj 20 cm\r\nLbr 16 cm\r\nTbl 3 cm",
     "model": "models/BB4Flora.glb",
-    "poster": "",
+    "poster": "posters/BB4Flora.jpg",
     "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
@@ -54,7 +54,7 @@
     "deskripsi": "Terbuat dari bahan tanah liat yang dibakar, berbentuk bersegi panjang, dan berwarna merah kecoklatan. Ini akibat dari pembakaran yang kurang baik. Memiliki ragam hias menyerupai tapak Kucing. Batu bata ini pada saat penjemuran diinjak kucing. Berfungsi sebagai batu penyusun Benteng Somba Opu. Keadaan benda utuh.",
     "dimensi": "Pj 33 cm\r\nLbr 17,5 cm\r\nTbl 4 cm",
     "model": "models/BB5TapakKucing.glb",
-    "poster": "",
+    "poster": "posters/BB5TapakKucing.jpg",
     "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
@@ -69,7 +69,7 @@
     "deskripsi": "Terbuat dari bahan tanah liat yang dibakar, berbentuk persegi panjang, dan berwarna merah bata. Memiliki ragam hias kaki ayam yang menggambarkan adanya hewan yang dikorbankan (maccera) pada saat ingin memulai pembuatan batu bata. Bertujuan agar terhindar dari musibah/marabahaya. Berfungsi sebagai dinding penyusun Benteng Somba Opu. Keadaan benda tidak utuh.",
     "dimensi": "Pj 16 cm\r\nLbr 13 cm\r\nTbl 3 cm",
     "model": "models/BB7KakiAyam.glb",
-    "poster": "",
+    "poster": "posters/BB7KakiAyam.jpg",
     "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
