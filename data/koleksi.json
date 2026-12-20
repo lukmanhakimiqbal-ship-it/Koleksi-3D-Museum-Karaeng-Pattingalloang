@@ -235,6 +235,7 @@
     "dimensi": "Gm. Atas 19 cm\r\nTg. 6,5 cm\r\nGm bawah 10 cm",
     "model": "models/PS5FrPiringAsing.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -247,8 +248,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/perak, berbentuk bulat pipih, terdapat aksara Arab/kaligrafi. Mata uang tersebut dibuat pada masa Pemerintahan Sultan Muhammad Said (Ayah Sultan Hasanuddin). Pernah dipergunakan di Kerajaan Gowa, sekitar abad ke XVI dan XVII. Berfungsi sebagai alat pembayaran yang sah. Keadaan benda utuh.",
     "dimensi": "Tbl. 0,1 mm\r\nGm. 1,8 cm\r\nBrt. 2,08 gr",
-    "model": "",
+    "model": "models/K1Kupa.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -261,8 +263,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/tembaga, berbentuk bulat pipih dan berlubang. Terdapat gambar mahkota, tulisan NEDERLANDSCH INDIE, angka tahun 1921, dan nilai nominal 5 cent, aksara arab, dan huruf Pallawa. Berfungsi sebagai alat pembayaran yang sah pada masanya.",
     "dimensi": "Tbl. 0,2 mm\r\nGm. 1,9 cm\r\nBrt. 4,86 gr",
-    "model": "",
+    "model": "models/K5Koin5Sen.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -275,8 +278,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/tembaga, berbentuk bulat pipih, terdapat gambar mahkota, gambar binatang singa, tulisan VOC dan angka tahun 1790. Berfungsi sebagai alat pembayaran yang sah pada masanya.",
     "dimensi": "Tbl 0,2 mm\r\nGm. 2,4 cm\r\nBrt. 4,56 gr",
-    "model": "",
+    "model": "models/K7KoinVOC1790.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -289,8 +293,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/tembaga, berbentuk bulat pipih, pada satu sisinya terdapat gambar mahkota, angka tahun 1868, tulisan NEDERLANDSCH INDIE dan nilai nominal 1 cent. Sisi lainnya terdapat Aksara Arab dan huruf Pallawa. Berfungsi sebagai alat pembayaran yang sah pada masanya. Keadaan benda utuh.",
     "dimensi": "Tbl 0,1 mm\r\nGm. 2,2 cm\r\nBrt 4,56 gr",
-    "model": "",
+    "model": "models/K9KoinAksaraArab.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -303,8 +308,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/tembaga, berbentuk bulat pipih, terdapat gambar mahkota, tulisan NEDERLANDSCH INDIE, angka tahun 1902, dan nilai nominal 1 Cent, aksara Arab dan huruf Pallawa. Berfungi sebagai alat pembayaran yang sah pada masanya. Keadaan benda utuh.",
     "dimensi": "Tbl 0,1 mm\r\nGm. 2,2 cm\r\nBrt. 4,18 gr",
-    "model": "",
+    "model": "models/K10Koin1Sen.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -317,8 +323,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/besi, berbentuk bulat, dan berwarna coklat tua, bagian tengahnya terdapat lubang yang relatif besar. Peluru meriam kuno tersebut dibuat dengan teknik cetak. Berfungsi sebagai peluru yang bertujuan untuk mendobrak dan menghancurkan musuh. Peluru tersebut digunakan pada saat perang Makassar yang terjadi pada tahun 1666 - 1667, 1668 - 1669.",
     "dimensi": "Gm 14 cm\r\nGm L 4 cm\r\nTbl 2 cm",
-    "model": "",
+    "model": "models/PL1PeluruMeriamBesar.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -331,8 +338,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/besi, berbentuk bulat, dan berwarna coklat tua, bagian tengahnya terdapat lubang yang relatif kecil. Peluru meriam kuno tersebut dibuat dengan teknik cetak. Berfungsi sebagai peluru yang bertujuan untuk mendobrak dan menghancurkan musuh. Peluru tersebut digunakan pada saat perang Makassar yang terjadi pada tahun 1666 - 1667, 1668 - 1669.",
     "dimensi": "Gm 11,5 cm\r\nGm L 2,5 cm\r\nTbl 2 cm",
-    "model": "",
+    "model": "models/PL2PeluruMeriamBesar.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -345,8 +353,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/besi, berbentuk bulat, dan berwarna coklat tua. Peluru meriam kuno tersebut dibuat dengan teknik cetak. Berfungsi sebagai peluru yang bertujuan untuk mendobrak dan menghancurkan musuh. Peluru tersebut digunakan pada saat perang Makassar yang terjadi pada tahun 1666 - 1667, 1668 - 1669.",
     "dimensi": "Gm 9,2 cm",
-    "model": "",
+    "model": "models/PL3PeluruMeriamSedang.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -359,8 +368,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/besi, berbentuk bulat, dan berwarna coklat tua. Peluru meriam kuno tersebut dibuat dengan teknik cetak. Berfungsi sebagai peluru yang bertujuan untuk mendobrak dan menghancurkan musuh. Peluru tersebut digunakan pada saat perang Makassar yang terjadi pada tahun 1666 - 1667, 1668 - 1669.",
     "dimensi": "Gm 8 cm",
-    "model": "",
+    "model": "models/PL6PeluruMeriamStoK.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   },
@@ -373,8 +383,9 @@
     "situs": "",
     "deskripsi": "Terbuat dari bahan logam/besi, berbentuk bulat, dan berwarna coklat tua. Peluru meriam kuno tersebut dibuat dengan teknik cetak. Berfungsi sebagai peluru yang bertujuan untuk menghancurkan musuh. Peluru tersebut digunakan pada perang Makassar pada tahun 1666 - 1667, 1668 - 1669.",
     "dimensi": "Gm 1,6 cm",
-    "model": "",
+    "model": "models/PL10PeluruMeriamKecil.glb",
     "poster": "",
+    "orientasi": "0deg 0deg 0deg",
     "kondisi": "",
     "tahun": ""
   }
