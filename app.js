@@ -50,10 +50,14 @@ function openDetail(kode) {
   $("#next").onclick = () => openDetail(list[(idx + 1) % list.length].kode);
   $("#prev").hidden = $("#next").hidden = list.length < 2;
   $("#pos").textContent = `${idx + 1} / ${list.length}`;
-
+  [list[(idx + 1) % list.length], list[(idx - 1 + list.length) % list.length]]
+    .forEach((n) => n.model && fetch(n.model).catch(() => {}));
   const mv = $("#mv"), err = $("#mv-error");
   err.hidden = true;
-  mv.addEventListener("error", () => (err.hidden = false), { once: true });
+  const ld = $("#loading");
+  ld.style.backgroundImage = k.poster ? `url('${k.poster}')` : "";
+  $("#loadfill").style.width = "0";
+  ld.hidden = mv.getAttribute("src") === k.model && mv.loaded;
   mv.setAttribute("alt", "Model 3D " + k.nama);
   mv.setAttribute("src", k.model);
   mv.setAttribute("orientation", k.orientasi || "0deg 0deg 0deg");
@@ -72,6 +76,9 @@ function openDetail(kode) {
 $("#close").addEventListener("click", () => $("#detail").close());
 $("#detail").addEventListener("close", () => history.replaceState(null, "", location.pathname));
 $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.target.close(); });
+$("#mv").addEventListener("progress", (e) => { $("#loadfill").style.width = Math.round(e.detail.totalProgress * 100) + "%"; });
+$("#mv").addEventListener("load", () => { $("#loading").hidden = true; });
+$("#mv").addEventListener("error", () => { $("#loading").hidden = true; $("#mv-error").hidden = false; });
 document.addEventListener("keydown", (e) => {
   if (!$("#detail").open || e.target.id === "mv") return;
   if (e.key === "ArrowLeft") $("#prev").click();
